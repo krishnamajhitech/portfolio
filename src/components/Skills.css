@@ -1,0 +1,42 @@
+/* Skills.css */
+.skills-section {
+    background-color: var(--bg-light);
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.skill-badge {
+    width: 120px;
+    height: 120px;
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: default;
+    background-color: white;
+}
+
+.skill-name {
+    font-weight: 600;
+    color: var(--text-main);
+    transition: color 0.3s ease;
+}
+
+.skill-badge:hover {
+    background-color: var(--primary);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(47, 164, 169, 0.3);
+}
+
+.skill-badge:hover .skill-name {
+    color: white;
+}
